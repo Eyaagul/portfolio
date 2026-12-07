@@ -1494,6 +1494,17 @@ main {
     object-fit: cover;
 }
 
+.cert-thumb.is-badge {
+    background:
+        radial-gradient(circle at 50% 45%, rgba(99, 102, 241, 0.16), transparent 72%),
+        linear-gradient(135deg, var(--bg-subtle) 0%, var(--bg-elevated) 100%);
+    padding: 0.65rem;
+}
+
+.cert-thumb.is-badge img {
+    object-fit: contain;
+}
+
 .cert-thumb-pdf {
     display: grid;
     place-items: center;
