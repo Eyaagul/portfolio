@@ -142,7 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
             toggleCertsBtn.setAttribute("aria-expanded", String(isExpanded));
             toggleCertsBtn.textContent = isExpanded
                 ? "Hide Certificates ▴"
-                : "View All Certificates (11) ▾";
+                : "View All Certificates (12) ▾";
 
             if (isExpanded) {
                 certVaultDrawer.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
@@ -177,6 +177,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const certModalImage = document.getElementById("cert-modal-image");
     const certModalPdf = document.getElementById("cert-modal-pdf");
     const certOriginalLink = document.getElementById("cert-original-link");
+    const certVerifyLink = document.getElementById("cert-verify-link");
     const certCloseBtn = document.getElementById("cert-close-btn");
 
     const projectModal = document.getElementById("project-modal");
@@ -218,7 +219,7 @@ document.addEventListener("DOMContentLoaded", () => {
         syncModalBodyLock();
     };
 
-    const openCertModal = (src, title, issuer) => {
+    const openCertModal = (src, title, issuer, verifyUrl) => {
         if (!certModal || !certModalTitle || !certOriginalLink) return;
 
         certModalTitle.textContent = title;
@@ -226,6 +227,16 @@ document.addEventListener("DOMContentLoaded", () => {
             certModalIssuer.textContent = issuer || "Verified Credential";
         }
         certOriginalLink.href = src;
+
+        if (certVerifyLink) {
+            if (verifyUrl) {
+                certVerifyLink.href = verifyUrl;
+                certVerifyLink.hidden = false;
+            } else {
+                certVerifyLink.href = "#";
+                certVerifyLink.hidden = true;
+            }
+        }
 
         const isPdf = src.toLowerCase().endsWith(".pdf");
         if (isPdf && certModalPdf) {
@@ -249,8 +260,9 @@ document.addEventListener("DOMContentLoaded", () => {
             const src = card.getAttribute("data-cert-src");
             const title = card.getAttribute("data-cert-title") || "Certificate";
             const issuer = card.getAttribute("data-cert-issuer") || "Verified Credential";
+            const verifyUrl = card.getAttribute("data-cert-verify") || "";
             if (src) {
-                openCertModal(src, title, issuer);
+                openCertModal(src, title, issuer, verifyUrl);
             }
         });
     });

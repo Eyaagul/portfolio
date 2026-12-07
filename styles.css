@@ -1364,6 +1364,18 @@ main {
     border: 1px solid var(--royal-gold-border);
 }
 
+.vault-badge.is-claude {
+    color: #c2410c;
+    background: rgba(234, 88, 12, 0.11);
+    border: 1px solid rgba(234, 88, 12, 0.34);
+}
+
+[data-theme="dark"] .vault-badge.is-claude {
+    color: #fb923c;
+    background: rgba(251, 146, 60, 0.14);
+    border-color: rgba(251, 146, 60, 0.36);
+}
+
 .cert-launcher-info h3 {
     font-size: 1.15rem;
     margin-top: 0.15rem;
@@ -1495,6 +1507,20 @@ main {
     background:
         radial-gradient(circle at 80% 20%, var(--royal-sapphire-soft), transparent 60%),
         linear-gradient(135deg, var(--bg-subtle) 0%, var(--bg-elevated) 100%);
+}
+
+.cert-thumb-pdf.is-claude {
+    background:
+        radial-gradient(circle at 82% 22%, rgba(234, 88, 12, 0.18), transparent 62%),
+        linear-gradient(135deg, var(--bg-subtle) 0%, var(--bg-elevated) 100%);
+}
+
+.cert-thumb-pdf.is-claude .pdf-brand {
+    color: #c2410c;
+}
+
+[data-theme="dark"] .cert-thumb-pdf.is-claude .pdf-brand {
+    color: #fb923c;
 }
 
 .pdf-emblem {
@@ -2046,6 +2072,8 @@ main {
     border-top: 1px solid var(--border);
     display: flex;
     justify-content: flex-end;
+    gap: 0.65rem;
+    flex-wrap: wrap;
     background: var(--bg-subtle);
 }
 

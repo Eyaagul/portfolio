@@ -251,8 +251,8 @@
                 <div class="kpi-cell is-amethyst">
                     <span class="kpi-index">04</span>
                     <div>
-                        <strong>11 Verified Credentials</strong>
-                        <p>Snowflake, Udemy, BCG X &amp; Xplore IT Corp</p>
+                        <strong>12 Verified Credentials</strong>
+                        <p>Claude Academy, Snowflake, Udemy &amp; BCG X</p>
                     </div>
                 </div>
             </div>
@@ -554,12 +554,13 @@
             <div class="bento-card cert-launcher reveal" id="cert-launcher">
                 <div class="cert-launcher-info">
                     <div class="cert-launcher-badges">
+                        <span class="vault-badge is-claude">1× Claude Academy (AI)</span>
                         <span class="vault-badge is-sapphire">4× Snowflake Badges</span>
                         <span class="vault-badge is-emerald">3× SQL &amp; SQLite</span>
                         <span class="vault-badge is-amethyst">2× Python &amp; Full Stack</span>
                         <span class="vault-badge is-gold">2× BCG X &amp; Excel</span>
                     </div>
-                    <h3>11 Verified Certificates &amp; Badges</h3>
+                    <h3>12 Verified Certificates &amp; Badges</h3>
                     <p>
                         Click <strong>View All Certificates</strong> to inspect the filterable credential vault and open
                         full-resolution certificate images or PDFs.
@@ -568,7 +569,7 @@
 
                 <button type="button" class="btn btn-primary cert-toggle-btn" id="toggle-certs-btn"
                     aria-expanded="false" aria-controls="cert-vault-drawer">
-                    View All Certificates (11) ▾
+                    View All Certificates (12) ▾
                 </button>
             </div>
 
@@ -577,7 +578,10 @@
                 <div class="cert-filter-bar" role="tablist" aria-label="Filter certificates by category">
                     <button type="button" class="filter-pill is-active" data-filter="all" role="tab"
                         aria-selected="true">
-                        All <span>11</span>
+                        All <span>12</span>
+                    </button>
+                    <button type="button" class="filter-pill" data-filter="ai" role="tab" aria-selected="false">
+                        AI &amp; Claude <span>1</span>
                     </button>
                     <button type="button" class="filter-pill" data-filter="snowflake" role="tab" aria-selected="false">
                         Snowflake <span>4</span>
@@ -594,6 +598,25 @@
                 </div>
 
                 <div class="cert-grid" id="cert-grid">
+                    <!-- AI & Claude Academy -->
+                    <button type="button" class="cert-card cert-trigger" data-category="ai"
+                        data-cert-src="assets/certificates/claude-academy-badge-claude-code-101.pdf"
+                        data-cert-title="Claude Code 101 — Course Completion Badge"
+                        data-cert-issuer="Claude Academy · Issued Dec 7, 2026"
+                        data-cert-verify="https://academy.claude.com/verify/9f5dac844f077b30dce67e83afa9f0f9">
+                        <div class="cert-thumb cert-thumb-pdf is-claude">
+                            <div class="pdf-emblem">
+                                <span class="pdf-brand">CLAUDE ACADEMY</span>
+                                <span class="pdf-badge-num">CLAUDE CODE 101</span>
+                                <small>Course Completion Badge</small>
+                            </div>
+                            <span class="cert-format-badge is-pdf">PDF</span>
+                        </div>
+                        <div class="cert-body">
+                            <span class="cert-issuer">Claude Academy · Dec 2026</span>
+                            <h3>Claude Code 101</h3>
+                        </div>
+                    </button>
                     <!-- Snowflake Badges 1-4 -->
                     <button type="button" class="cert-card cert-trigger" data-category="snowflake"
                         data-cert-src="assets/certificates/Snowflake.jpg"
@@ -915,6 +938,9 @@
                 <iframe id="cert-modal-pdf" title="Certificate PDF preview"></iframe>
             </div>
             <footer class="modal-footer">
+                <a id="cert-verify-link" class="btn btn-sm btn-outline" href="#" target="_blank" rel="noopener" hidden>
+                    Verify Badge ↗
+                </a>
                 <a id="cert-original-link" class="btn btn-sm btn-primary" href="#" target="_blank" rel="noopener">
                     Open Original File ↗
                 </a>
