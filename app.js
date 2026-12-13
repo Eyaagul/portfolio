@@ -142,7 +142,7 @@ document.addEventListener("DOMContentLoaded", () => {
             toggleCertsBtn.setAttribute("aria-expanded", String(isExpanded));
             toggleCertsBtn.textContent = isExpanded
                 ? "Hide Certificates ▴"
-                : "View All Certificates (13) ▾";
+                : "View All Certificates (14) ▾";
 
             if (isExpanded) {
                 certVaultDrawer.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "nearest" });
