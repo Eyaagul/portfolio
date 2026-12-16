@@ -319,6 +319,32 @@ document.addEventListener("DOMContentLoaded", () => {
                     text: "Python (Pandas), PostgreSQL, SQL, Power BI, Microsoft Excel · GitHub: github.com/Eyaagul"
                 }
             ]
+        },
+        "smart-inventory": {
+            type: "PRJ-03 // Cloud & DevOps Project",
+            title: "Smart Inventory & Order Management System",
+            blocks: [
+                {
+                    heading: "Application & Containerization",
+                    items: [
+                        "Developed a two-tier web application with a React frontend, Flask backend, and MySQL database.",
+                        "Containerized the frontend and backend using Docker and managed multi-container services using Docker Compose.",
+                        "Configured container health checks, restart policies, and persistent MySQL storage using Docker Compose."
+                    ]
+                },
+                {
+                    heading: "CI/CD Pipeline & AWS Deployment",
+                    items: [
+                        "Created Docker images and published them to Docker Hub for image distribution.",
+                        "Implemented a Jenkins CI/CD pipeline to automatically build and push updated Docker images when changes were pushed to GitHub.",
+                        "Deployed the application on an AWS EC2 Ubuntu instance and configured Jenkins to connect to EC2 through SSH for automated deployment."
+                    ]
+                },
+                {
+                    heading: "Core Stack & Repository",
+                    text: "React, Flask, MySQL, Docker, Docker Compose, Docker Hub, Jenkins CI/CD, AWS EC2 (Ubuntu), SSH · GitHub: github.com/Eyaagul/smart-inventory-order-system"
+                }
+            ]
         }
     };
 

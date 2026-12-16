@@ -1195,7 +1195,7 @@ main {
    ========================================================================== */
 .project-bento {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1rem;
 }
 
@@ -1213,6 +1213,10 @@ main {
 
 .project-card.is-emerald {
     border-top-color: var(--royal-emerald);
+}
+
+.project-card.is-gold {
+    border-top-color: var(--royal-gold);
 }
 
 .project-top {
@@ -1236,6 +1240,10 @@ main {
 
 .is-emerald .project-type {
     color: var(--royal-emerald);
+}
+
+.is-gold .project-type {
+    color: var(--royal-gold);
 }
 
 .project-num {
@@ -2207,6 +2215,10 @@ body.has-motion .reveal.is-visible {
 
     .site-nav a span {
         display: none;
+    }
+
+    .project-bento {
+        grid-template-columns: 1fr;
     }
 }
 
